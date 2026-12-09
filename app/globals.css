@@ -763,3 +763,123 @@ input,
 textarea {
   font-size: 16px
 }
+
+
+.erg-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center
+}
+
+.pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: .8rem;
+  background: var(--line)
+}
+
+.pill.on {
+  background: var(--aqua);
+  color: var(--ink)
+}
+
+.pill.busy {
+  background: var(--sun);
+  color: var(--ink)
+}
+
+.erg-info,
+.erg-help {
+  margin-top: 10px;
+  color: var(--mute);
+  font-size: .88rem
+}
+
+.erg-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 14px 0
+}
+
+.tile {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 12px 14px;
+  border-bottom: 3px solid var(--sun)
+}
+
+.tile.big {
+  border-color: var(--flame)
+}
+
+.tile small {
+  display: block;
+  color: var(--mute);
+  font-size: .75rem;
+  font-weight: 600
+}
+
+.tile b {
+  font-family: var(--f-display);
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1.1
+}
+
+.erg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px
+}
+
+.btn:disabled {
+  opacity: .5;
+  cursor: default
+}
+
+.erg-h {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.6rem;
+  margin: 18px 0 8px
+}
+
+.group {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 10px
+}
+
+.group h3 {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-bottom: 6px
+}
+
+.group table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem
+}
+
+.group td {
+  padding: 5px 0;
+  border-top: 1px solid #ffffff10
+}
+
+.group td:nth-child(2) {
+  text-align: right;
+  font-weight: 700
+}
+
+.group td:nth-child(3) {
+  text-align: right;
+  color: var(--mute);
+  width: 26%
+}

@@ -7,6 +7,7 @@ export default function NavBar() {
   const items = [
     { href: "/", label: "Week plan", icon: "📅" },
     { href: "/measurements", label: "Sessions", icon: "⏱️" },
+    { href: "/erg", label: "PM5 Live", icon: "📡 🚣" },
   ];
   return (
     <nav className="nav">

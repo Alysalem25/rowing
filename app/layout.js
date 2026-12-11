@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
     <html lang="en" dir="ltr">
       <body className={`${display.variable} ${body.variable}`}>
         <NavBar />
-        <main className="wrap">{children}</main>
+        <main className="">{children}</main>
       </body>
     </html>
   );

@@ -225,6 +225,7 @@ export default function Measurements() {
               </div>
             </div>
             {r.note && <p className="m-note">{r.note}</p>}
+            {r.detail && <Link className="open-link" href={`/session?id=${r.detail}`}>▶ Open full analysis</Link>}
           </article>
         ))}
       </section>

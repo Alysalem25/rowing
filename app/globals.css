@@ -98,8 +98,8 @@ button:focus-visible {
 }
 
 .narrow {
-  max-width: 900px;
-  margin-inline: auto
+  max-width: 100%;
+  /* margin-inline: auto */
 }
 
 /* nav */
@@ -764,7 +764,7 @@ textarea {
   font-size: 16px
 }
 
-
+/* =================================================== */
 .erg-status {
   display: flex;
   flex-wrap: wrap;
@@ -883,3 +883,53 @@ textarea {
   color: var(--mute);
   width: 26%
 }
+
+
+/* ======================================================== */
+
+.chart{background:var(--panel);border-radius:14px;padding:12px 8px 8px;margin-bottom:10px}
+.chart h3{font-family:var(--f-display);font-style:italic;font-size:1.15rem;margin:0 0 6px 8px}
+.charts-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.charts-grid{grid-template-columns:1fr}}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+@media(max-width:700px){.kv{grid-template-columns:1fr}}
+.kv div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #ffffff10;padding:7px 0;font-size:.9rem}
+.kv span{color:var(--mute)}.kv b{text-align:right}
+.field-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.field-row input,.field-row select{width:110px}
+.erg-h3{font-family:var(--f-display);font-style:italic;font-size:1.3rem;margin-bottom:8px}
+.split-wrap{overflow-x:auto}
+.split{width:100%;border-collapse:collapse;font-size:.9rem;min-width:420px}
+.split th{text-align:left;color:var(--mute);font-weight:600;padding:4px 6px}
+.split td{padding:6px;border-top:1px solid #ffffff10}
+
+/* ========================================= */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{background:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--foam)}
+.chip:hover{border-color:var(--aqua)}
+.check-row{flex-direction:row;align-items:center;gap:8px;margin-top:12px}
+.check-row input{width:auto}
+.plan-sum{cursor:pointer;font-weight:700;color:var(--aqua);margin:12px 0}
+.notice{margin-top:12px;border-radius:12px;padding:12px 14px;background:var(--ink);border-left:5px solid var(--aqua)}
+.notice.warn{border-color:var(--flame)}
+.notice p{margin:6px 0;color:var(--mute);font-size:.9rem}
+.notice pre{white-space:pre-wrap;font-size:.75rem;color:var(--mute);margin-top:6px}
+.monitor{background:var(--panel);border-radius:18px;padding:14px;margin-bottom:12px}
+.mon-banner{font-family:var(--f-display);font-style:italic;font-weight:800;font-size:1.5rem}
+.mon-banner.armed{color:var(--sun)}.mon-banner.active{color:var(--flame)}.mon-banner.done{color:var(--aqua)}
+.mon-progress{height:12px;background:#ffffff1f;border-radius:9px;overflow:hidden;margin:10px 0 4px}
+.mon-progress i{display:block;height:100%;background:var(--flame);border-radius:9px;transition:width .4s}
+.mon-remaining{color:var(--mute);font-size:.9rem;margin-bottom:12px}
+.mon-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.mon-grid{grid-template-columns:repeat(3,1fr)}}
+.mon-tile{background:var(--ink);border-radius:14px;padding:12px 14px;border-bottom:4px solid var(--line)}
+.mon-tile small{display:block;color:var(--mute);font-weight:600;font-size:.8rem}
+.mon-tile b{font-family:var(--f-display);font-size:2.8rem;font-weight:800;line-height:1.05}
+.mon-tile span{display:block;color:var(--mute);font-size:.8rem}
+.mon-tile.ok{border-color:var(--aqua)}.mon-tile.warn{border-color:var(--sun)}.mon-tile.bad{border-color:var(--flame)}
+.mon-proj{margin-top:12px;font-size:.95rem}.mon-proj.ok b{color:var(--aqua)}.mon-proj.warn b{color:var(--sun)}
+.mon-splits{display:flex;gap:8px;overflow-x:auto;margin-top:12px}
+.mon-splits div{flex:0 0 96px;background:var(--ink);border-radius:12px;padding:8px 10px;border-bottom:3px solid var(--line)}
+.mon-splits small{display:block;color:var(--mute)}.mon-splits b{font-family:var(--f-display);font-size:1.5rem}
+.mon-splits span{display:block;color:var(--mute);font-size:.72rem}
+.mon-splits .ok{border-color:var(--aqua)}.mon-splits .warn{border-color:var(--sun)}.mon-splits .bad{border-color:var(--flame)}

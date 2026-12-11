@@ -9,6 +9,7 @@ import {
   toKey,
   weekStartOf,
 } from "@/lib/utils";
+import Link from "next/link";
 import { workouts } from "@/lib/store";
 export default function Home() {
   const [start, setStart] = useState(() => weekStartOf());
@@ -81,7 +82,18 @@ export default function Home() {
         done={done}
         total={items.length}
       />
-
+      <Link
+        href="/erg"
+        className="btn"
+        style={{
+          display: "block",
+          textAlign: "center",
+          textDecoration: "none",
+          marginBottom: 14,
+        }}
+      >
+        🚣 Start workout
+      </Link>
       <div className="weeknav">
         <button onClick={() => setStart(addDays(start, -7))}>← Prev</button>
         {!isCurrent && (

@@ -6,7 +6,7 @@ export default function manifest() {
     start_url: "/",
     scope: "/",
     display: "standalone",
-    orientation: "portrait",
+    orientation: "any",
     background_color: "#061a2e",
     theme_color: "#061a2e",
     icons: [
@@ -14,5 +14,6 @@ export default function manifest() {
       { src: "/icons/512", sizes: "512x512", type: "image/png", purpose: "any" },
       { src: "/icons/512", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
+    
   };
 }

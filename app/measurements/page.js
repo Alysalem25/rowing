@@ -12,7 +12,7 @@ import {
 } from "@/lib/utils";
 import { measurements } from "@/lib/store";
 import Backup from "@/components/Backup";
-
+import Link from "next/link";
 const empty = { distance: "", time: "", pace: "", watts: "", note: "" };
 
 export default function Measurements() {

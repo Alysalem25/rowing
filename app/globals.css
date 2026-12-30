@@ -933,3 +933,34 @@ textarea {
 .mon-splits small{display:block;color:var(--mute)}.mon-splits b{font-family:var(--f-display);font-size:1.5rem}
 .mon-splits span{display:block;color:var(--mute);font-size:.72rem}
 .mon-splits .ok{border-color:var(--aqua)}.mon-splits .warn{border-color:var(--sun)}.mon-splits .bad{border-color:var(--flame)}
+
+
+
+/* 
+
+*/
+
+/* ===== Focus mode v2 (append AFTER the earlier focus-mode.css blocks) ===== */
+.focus .leaflet-container{background:#04121f}
+.hud-card{background:linear-gradient(160deg,#0b2842f2,#061a2ee6);border:1px solid #ffffff14;border-bottom:4px solid var(--line);box-shadow:0 6px 20px #0008;border-radius:18px}
+.hud-card.tl{border-bottom-color:var(--aqua)}
+.hud-card.bl{border-bottom-color:var(--sun)}
+.hud-card.br{border-bottom-color:var(--flame)}
+.hud-card b{text-shadow:0 2px 12px #000a}
+.hud-card.tr b{font-size:clamp(2.3rem,11vw,3.9rem)}
+.hud-card.ok b{color:var(--aqua)}.hud-card.warn b{color:var(--sun)}.hud-card.bad b{color:var(--flame)}
+.beat{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--flame);margin-right:6px;vertical-align:middle;animation:beat var(--beat,2.5s) ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(.7);opacity:.5}40%{transform:scale(1.35);opacity:1}}
+.hud-bar{height:30px;border:1px solid #ffffff14;box-shadow:0 6px 20px #0008}
+.hud-bar i{background:linear-gradient(90deg,#ff5a1f,#ffc233)}
+.hud-bar em{font-size:.74rem;text-shadow:0 1px 4px #000}
+.focus-connect{position:absolute;z-index:4;top:calc(env(safe-area-inset-top) + 64px);left:50%;transform:translateX(-50%);background:var(--flame);color:#fff;border:0;border-radius:999px;padding:11px 22px;font-weight:800;font-size:1rem;cursor:pointer;box-shadow:0 6px 24px #000a;white-space:nowrap}
+.focus-connect:disabled{opacity:.7}
+.pin-tip{background:#061a2ee6;border:1px solid #ffffff22;color:#fff;font-weight:700;border-radius:8px;box-shadow:none}
+.pin-tip:before{display:none}
+.boat-ring{animation-duration:2.5s}
+.leaflet-tooltip{background:#061a2ee6;color:#eaf6f7;border:1px solid #ffffff22}
+@media (orientation:landscape) and (max-height:520px){
+  .hud-card.tr b{font-size:clamp(1.7rem,9vh,2.8rem)}
+  .focus-connect{top:calc(env(safe-area-inset-top) + 60px)}
+}
